@@ -3055,3 +3055,5 @@ alpaca.common.exceptions.APIError: {"message": "too many requests."}
 2026-11-30 22:48:58 ET [INFO] [LTC/USD] No crossover and no position. Nothing to do.
 2026-11-30 22:48:58 ET [INFO] Done: 11 symbol(s) checked, 0 failed
 2026-11-30 22:48:58 ET [INFO] ------------------------------------------------------------
+2026-12-02 06:45:59 ET [INFO] Running crossover bot for AAPL, MSFT, NVDA, SPY, JPM, BTC/USD, ETH/USD, DOGE/USD, SOL/USD, XRP/USD, LTC/USD (short=20, long=50, size=20% of equity, stop-loss=5%, paper=True, dry_run=False)
+2026-12-02 06:45:59 ET [INFO] Waiting 9840 seconds for market open at 09:30 ET
