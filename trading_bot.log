@@ -3210,3 +3210,38 @@ alpaca.common.exceptions.APIError: {"message": "too many requests."}
 2026-12-05 16:16:47 ET [INFO] [LTC/USD] No crossover and no position. Nothing to do.
 2026-12-05 16:16:47 ET [INFO] Done: 6 symbol(s) checked, 0 failed
 2026-12-05 16:16:47 ET [INFO] ------------------------------------------------------------
+2026-12-06 16:15:10 ET [INFO] Running crossover bot for AAPL, MSFT, NVDA, SPY, JPM, BTC/USD, ETH/USD, DOGE/USD, SOL/USD, XRP/USD, LTC/USD (short=20, long=50, size=20% of equity, stop-loss=5%, paper=True, dry_run=False)
+2026-12-06 16:15:10 ET [INFO] Stock market closed today (2026-12-06).
+2026-12-06 16:15:10 ET [INFO] Checking crypto only: BTC/USD, ETH/USD, DOGE/USD, SOL/USD, XRP/USD, LTC/USD
+2026-12-06 16:15:11 ET [INFO] [BTC/USD] Data: 100 completed days ending 2026-12-05
+2026-12-06 16:15:11 ET [INFO] [BTC/USD] Previous day (2026-12-04): 20-day MA 59858.4, 50-day MA 70602.6
+2026-12-06 16:15:11 ET [INFO] [BTC/USD] Latest day   (2026-12-05): close 43021.3, 20-day MA 58743.4, 50-day MA 69832.9
+2026-12-06 16:15:11 ET [INFO] [BTC/USD] Signal: none
+2026-12-06 16:15:11 ET [INFO] [BTC/USD] No crossover and no position. Nothing to do.
+2026-12-06 16:15:11 ET [INFO] [ETH/USD] Data: 100 completed days ending 2026-12-05
+2026-12-06 16:15:11 ET [INFO] [ETH/USD] Previous day (2026-12-04): 20-day MA 1687.52, 50-day MA 2030.39
+2026-12-06 16:15:11 ET [INFO] [ETH/USD] Latest day   (2026-12-05): close 1328.21, 20-day MA 1662.2, 50-day MA 2008.56
+2026-12-06 16:15:11 ET [INFO] [ETH/USD] Signal: none
+2026-12-06 16:15:11 ET [INFO] [ETH/USD] No crossover and no position. Nothing to do.
+2026-12-06 16:15:11 ET [INFO] [DOGE/USD] Data: 100 completed days ending 2026-12-05
+2026-12-06 16:15:11 ET [INFO] [DOGE/USD] Previous day (2026-12-04): 20-day MA 0.0567629, 50-day MA 0.0674352
+2026-12-06 16:15:11 ET [INFO] [DOGE/USD] Latest day   (2026-12-05): close 0.0445332, 20-day MA 0.0559964, 50-day MA 0.0667093
+2026-12-06 16:15:11 ET [INFO] [DOGE/USD] Signal: none
+2026-12-06 16:15:11 ET [INFO] [DOGE/USD] No crossover and no position. Nothing to do.
+2026-12-06 16:15:12 ET [INFO] [SOL/USD] Data: 100 completed days ending 2026-12-05
+2026-12-06 16:15:12 ET [INFO] [SOL/USD] Previous day (2026-12-04): 20-day MA 70.6607, 50-day MA 85.1382
+2026-12-06 16:15:12 ET [INFO] [SOL/USD] Latest day   (2026-12-05): close 56.56, 20-day MA 69.8525, 50-day MA 84.1827
+2026-12-06 16:15:12 ET [INFO] [SOL/USD] Signal: none
+2026-12-06 16:15:12 ET [INFO] [SOL/USD] No crossover and no position. Nothing to do.
+2026-12-06 16:15:12 ET [INFO] [XRP/USD] Data: 100 completed days ending 2026-12-05
+2026-12-06 16:15:12 ET [INFO] [XRP/USD] Previous day (2026-12-04): 20-day MA 0.928565, 50-day MA 1.10553
+2026-12-06 16:15:12 ET [INFO] [XRP/USD] Latest day   (2026-12-05): close 0.737123, 20-day MA 0.916731, 50-day MA 1.09409
+2026-12-06 16:15:12 ET [INFO] [XRP/USD] Signal: none
+2026-12-06 16:15:12 ET [INFO] [XRP/USD] No crossover and no position. Nothing to do.
+2026-12-06 16:15:12 ET [INFO] [LTC/USD] Data: 100 completed days ending 2026-12-05
+2026-12-06 16:15:12 ET [INFO] [LTC/USD] Previous day (2026-12-04): 20-day MA 42.2636, 50-day MA 49.9352
+2026-12-06 16:15:12 ET [INFO] [LTC/USD] Latest day   (2026-12-05): close 32.245, 20-day MA 41.5979, 50-day MA 49.3867
+2026-12-06 16:15:12 ET [INFO] [LTC/USD] Signal: none
+2026-12-06 16:15:12 ET [INFO] [LTC/USD] No crossover and no position. Nothing to do.
+2026-12-06 16:15:12 ET [INFO] Done: 6 symbol(s) checked, 0 failed
+2026-12-06 16:15:12 ET [INFO] ------------------------------------------------------------
