@@ -4357,3 +4357,42 @@ alpaca.common.exceptions.APIError: {"message": "too many requests."}
 2026-12-31 15:30:26 ET [INFO] [LTC/USD] No crossover and no position. Nothing to do.
 2026-12-31 15:30:26 ET [INFO] Done: 11 symbol(s) checked, 0 failed
 2026-12-31 15:30:26 ET [INFO] ------------------------------------------------------------
+2027-01-01 15:50:23 ET [INFO] Running crossover bot for AAPL, MSFT, NVDA, SPY, JPM, BTC/USD, ETH/USD, DOGE/USD, SOL/USD, XRP/USD, LTC/USD (short=20, long=50, size=20% of equity, stop-loss=5%, paper=True, dry_run=False)
+2027-01-01 15:50:23 ET [INFO] Stock market closed today (2027-01-01).
+2027-01-01 15:50:23 ET [INFO] Checking crypto only: BTC/USD, ETH/USD, DOGE/USD, SOL/USD, XRP/USD, LTC/USD
+2027-01-01 15:50:23 ET [INFO] [BTC/USD] Data: 100 completed days ending 2026-12-31
+2027-01-01 15:50:23 ET [INFO] [BTC/USD] Previous day (2026-12-30): 20-day MA 47223.9, 50-day MA 54014.5
+2027-01-01 15:50:23 ET [INFO] [BTC/USD] Latest day   (2026-12-31): close 49316.7, 20-day MA 47343, 50-day MA 53522.2
+2027-01-01 15:50:23 ET [INFO] [BTC/USD] Signal: none
+2027-01-01 15:50:23 ET [INFO] [BTC/USD] No crossover and no position. Nothing to do.
+2027-01-01 15:50:23 ET [INFO] [ETH/USD] Data: 100 completed days ending 2026-12-31
+2027-01-01 15:50:23 ET [INFO] [ETH/USD] Previous day (2026-12-30): 20-day MA 1505.62, 50-day MA 1604.32
+2027-01-01 15:50:23 ET [INFO] [ETH/USD] Latest day   (2026-12-31): close 1597.61, 20-day MA 1513.06, 50-day MA 1595.19
+2027-01-01 15:50:23 ET [INFO] [ETH/USD] Signal: none
+2027-01-01 15:50:23 ET [INFO] [ETH/USD] No crossover and no position. Nothing to do.
+2027-01-01 15:50:23 ET [INFO] [DOGE/USD] Data: 100 completed days ending 2026-12-31
+2027-01-01 15:50:23 ET [INFO] [DOGE/USD] Previous day (2026-12-30): 20-day MA 0.0477816, 50-day MA 0.0526692
+2027-01-01 15:50:23 ET [INFO] [DOGE/USD] Latest day   (2026-12-31): close 0.0460855, 20-day MA 0.0477209, 50-day MA 0.0522421
+2027-01-01 15:50:23 ET [INFO] [DOGE/USD] Signal: none
+2027-01-01 15:50:23 ET [INFO] [DOGE/USD] No crossover and no position. Nothing to do.
+2027-01-01 15:50:23 ET [INFO] [SOL/USD] Data: 100 completed days ending 2026-12-31
+2027-01-01 15:50:23 ET [INFO] [SOL/USD] Previous day (2026-12-30): 20-day MA 58.463, 50-day MA 65.0475
+2027-01-01 15:50:23 ET [INFO] [SOL/USD] Latest day   (2026-12-31): close 59.7215, 20-day MA 58.5851, 50-day MA 64.5784
+2027-01-01 15:50:23 ET [INFO] [SOL/USD] Signal: none
+2027-01-01 15:50:24 ET [INFO] [SOL/USD] No crossover and no position. Nothing to do.
+2027-01-01 15:50:24 ET [INFO] [XRP/USD] Data: 100 completed days ending 2026-12-31
+2027-01-01 15:50:24 ET [INFO] [XRP/USD] Previous day (2026-12-30): 20-day MA 0.773172, 50-day MA 0.854515
+2027-01-01 15:50:24 ET [INFO] [XRP/USD] Latest day   (2026-12-31): close 0.738958, 20-day MA 0.771412, 50-day MA 0.848271
+2027-01-01 15:50:24 ET [INFO] [XRP/USD] Signal: none
+2027-01-01 15:50:24 ET [INFO] [XRP/USD] No crossover and no position. Nothing to do.
+2027-01-01 15:50:24 ET [INFO] [LTC/USD] Data: 100 completed days ending 2026-12-31
+2027-01-01 15:50:24 ET [INFO] [LTC/USD] Previous day (2026-12-30): 20-day MA 41.1701, 50-day MA 41.4303
+2027-01-01 15:50:24 ET [INFO] [LTC/USD] Latest day   (2026-12-31): close 39.9473, 20-day MA 41.2349, 50-day MA 41.2253
+2027-01-01 15:50:24 ET [INFO] [LTC/USD] Signal: buy
+2027-01-01 15:50:24 ET [INFO] [LTC/USD] Sizing: 20% of equity $99374.25, available cash $99374.25 -> $19874.85
+2027-01-01 15:50:24 ET [INFO] [LTC/USD] Buy order submitted: $19874.85 (id=4afb804f-6d0e-48f1-99e4-090dbdb9de1a)
+2027-01-01 15:50:25 ET [INFO] [LTC/USD] Bought 478.17 unit(s) at $41.1056
+2027-01-01 15:50:25 ET [INFO] [LTC/USD] Stop-loss placed: sell 478.17 unit(s) if price <= $39.0503, limit $38.6598 (id=8d611b53-2b77-4af9-92fa-3af59295073b, good until canceled)
+2027-01-01 15:50:25 ET [INFO] Done: 6 symbol(s) checked, 0 failed
+2027-01-01 15:50:26 ET [INFO] Notification email sent to sivaragavansivanathan@gmail.com
+2027-01-01 15:50:26 ET [INFO] ------------------------------------------------------------
